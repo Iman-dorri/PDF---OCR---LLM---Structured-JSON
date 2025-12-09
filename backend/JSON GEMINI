@@ -1,0 +1,133 @@
+RAW LLM JSON:
+{
+  "exchange": "ASX",
+  "symbolCount": 1,
+  "filingCount": 1,
+  "filingData": [
+    {
+      "symbol": null,
+      "issuer": {
+        "name": "ENEGEX LIMITED",
+        "abn": "28 160 818 986"
+      },
+      "filingMeta": {
+        "formCode": "3Y",
+        "filingType": "DIRECTOR_INTEREST",
+        "dateOfNotice": "19 November 2025",
+        "dateOfLastNotice": "13 December 2024"
+      },
+      "directorInterest": {
+        "directorName": "David Nicholas Castleden",
+        "dateOfChange": "12 November 2025",
+        "natureOfChange": "Participation in share placement and grant of incentive options both as approved by Shareholders on 31 October 2025.",
+        "part1": {
+          "directOrIndirectInterest": "Indirect",
+          "natureOfIndirectInterest": [
+            "Cratonix Pty Ltd \u2013 Director controlled entity",
+            "Mr David Nicholas Castleden <Bullet Reef S/F A/C> - Trustee and beneficiary",
+            "Mr David Nicholas Saunt Castleden <DN Castleden Family Trust> - Trustee and potential beneficiary."
+          ],
+          "securitiesHeldPriorToChange": [
+            {
+              "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+              "description": [
+                "3,739,604 Fully Paid Ordinary Shares",
+                "2,500,000 Tranche 1 unlisted options \u2013 exercisable at $0.10 on or before 30 June 2027",
+                "2,500,000 Tranche 2 unlisted options \u2013 exercisable at $0.20 on or before 1 July 2027"
+              ]
+            }
+          ],
+          "classOfSecurities": [
+            "1) Fully paid ordinary shares",
+            "2) Unlisted Incentive Options exercisable at $0.07 on or before 12 November 2028"
+          ],
+          "numberAcquired": [
+            "1) 1,500,000",
+            "2) 1,250,000"
+          ],
+          "numberDisposed": "N/a",
+          "valueConsideration": "$75,000",
+          "securitiesHeldAfterChange": [
+            {
+              "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+              "description": [
+                "3,739,604 Fully Paid Ordinary Shares",
+                "2,500,000 Tranche 1 unlisted options \u2013 exercisable at $0.10 on or before 30 June 2027",
+                "2,500,000 Tranche 2 unlisted options \u2013 exercisable at $0.20 on or before 1 July 2027"
+              ]
+            },
+            {
+              "holder": "Cratonix Pty Ltd",
+              "description": [
+                "1,500,000 Fully Paid Ordinary Shares"
+              ]
+            },
+            {
+              "holder": "Mr David Nicholas Saunt Castleden <DN Castleden Family Trust>",
+              "description": [
+                "1,250,000 unlisted options \u2013 exercisable at $0.07 on or before 12 November 2028"
+              ]
+            }
+          ]
+        },
+        "part2": {
+          "detailOfContract": "N/A",
+          "natureOfInterest": "N/A",
+          "nameOfRegisteredHolder": "N/A",
+          "dateOfChange": "N/A",
+          "numAndClassSecuritiesPriorToChange": "N/A",
+          "interestAcquired": "N/A",
+          "interestDisposed": "N/A",
+          "valueConsideration": "N/A",
+          "interestAfterChange": "N/A"
+        },
+        "part3": {
+          "tradedDuringClosedPeriod": "No",
+          "priorWrittenClearanceProvided": "N/A",
+          "dateClearanceProvided": "N/A"
+        }
+      },
+      "substantialHolder": null
+    }
+  ]
+}
+Final LLM JSON:
+{
+  "exchange": "ASX",
+  "symbolCount": 1,
+  "filingCount": 1,
+  "filingData": [
+    {
+      "symbol": null,
+      "issuer": {
+        "asxCode": null,
+        "name": "ENEGEX LIMITED",
+        "abn": "28 160 818 986",
+        "industry": null,
+        "country": "AU"
+      },
+      "filingMeta": {
+        "filingId": null,
+        "formCode": "3Y",
+        "filingType": "DIRECTOR_INTEREST",
+        "filingSubType": null,
+        "lodgementDateTime": null,
+        "effectiveDate": null,
+        "announcementTitle": null,
+        "source": "ASX",
+        "sourceDocumentUrl": null,
+        "isAmendment": null,
+        "currency": "AUD"
+      },
+      "directorInterest": {
+        "formCode": null,
+        "director": null,
+        "priorHolding": null,
+        "transactions": [],
+        "holdingAfter": null,
+        "closedPeriodInfo": null
+      },
+      "substanceHolder": null
+    }
+  ]
+}

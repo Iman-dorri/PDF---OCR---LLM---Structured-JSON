@@ -1,0 +1,214 @@
+RAW LLM JSON:
+{
+  "exchange": "ASX",
+  "symbolCount": 1,
+  "filingCount": 1,
+  "filingData": [
+    {
+      "symbol": "ENEGEX",
+      "issuer": {
+        "name": "ENEGEX LIMITED",
+        "abn": "28 160 818 986"
+      },
+      "filingMeta": {
+        "formCode": "3Y",
+        "filingType": "DIRECTOR_INTEREST",
+        "dateOfNotice": "2025-11-19",
+        "dateOfLastNotice": "2024-12-13"
+      },
+      "directorInterest": {
+        "directorName": "David Nicholas Castleden",
+        "dateOfChange": "2025-11-12",
+        "directOrIndirectInterest": "Indirect",
+        "natureOfIndirectInterest": "Cratonix Pty Ltd \u2013 Director controlled entity",
+        "circumstances": "Mr David Nicholas Castleden <Bullet Reef S/F A/C> - Trustee and beneficiary; Mr David Nicholas Saunt Castleden <DN Castleden Family Trust> - Trustee and potential beneficiary.",
+        "securitiesBeforeChange": [
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 3739604
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 1 unlisted options exercisable at $0.10 on or before 30 June 2027",
+            "quantity": 2500000
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 2 unlisted options exercisable at $0.20 on or before 1 July 2027",
+            "quantity": 2500000
+          }
+        ],
+        "securitiesAcquired": [
+          {
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 1500000
+          },
+          {
+            "class": "Unlisted Incentive Options exercisable at $0.07 on or before 12 November 2028",
+            "quantity": 1250000
+          }
+        ],
+        "securitiesDisposed": null,
+        "consideration": 75000,
+        "securitiesAfterChange": [
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 3739604
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 1 unlisted options exercisable at $0.10 on or before 30 June 2027",
+            "quantity": 2500000
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 2 unlisted options exercisable at $0.20 on or before 1 July 2027",
+            "quantity": 2500000
+          },
+          {
+            "holder": "Cratonix Pty Ltd",
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 1500000
+          },
+          {
+            "holder": "Mr David Nicholas Saunt Castleden <DN Castleden Family Trust>",
+            "class": "unlisted options exercisable at $0.07 on or before 12 November 2028",
+            "quantity": 1250000
+          }
+        ],
+        "natureOfChange": "Participation in share placement and grant of securities under dividend reinvestment plan, participation in buy-back",
+        "contractInterests": {
+          "detailOfContract": null,
+          "natureOfInterest": null,
+          "nameOfRegisteredHolder": null,
+          "dateOfChange": null,
+          "numberAndClassOfSecuritiesPrior": null,
+          "interestAcquired": null,
+          "interestDisposed": null,
+          "valueConsideration": null,
+          "interestAfterChange": null
+        },
+        "closedPeriodTrade": {
+          "wereInterestsTradedDuringClosedPeriod": "No",
+          "priorWrittenClearanceProvided": "N/A",
+          "dateClearanceProvided": "N/A"
+        }
+      },
+      "substantialHolder": null
+    }
+  ]
+}
+Final LLM JSON:
+{
+  "exchange": "ASX",
+  "symbolCount": 1,
+  "filingCount": 1,
+  "filingData": [
+    {
+      "symbol": "ENEGEX",
+      "issuer": {
+        "asxCode": null,
+        "name": "ENEGEX LIMITED",
+        "abn": "28 160 818 986",
+        "industry": null,
+        "country": "AU"
+      },
+      "filingMeta": {
+        "filingId": null,
+        "formCode": "3Y",
+        "filingType": "DIRECTOR_INTEREST",
+        "filingSubType": null,
+        "lodgementDateTime": null,
+        "effectiveDate": null,
+        "announcementTitle": null,
+        "source": "ASX",
+        "sourceDocumentUrl": null,
+        "isAmendment": null,
+        "currency": "AUD"
+      },
+      "directorInterest": {
+        "directorName": "David Nicholas Castleden",
+        "dateOfChange": "2025-11-12",
+        "directOrIndirectInterest": "Indirect",
+        "natureOfIndirectInterest": "Cratonix Pty Ltd – Director controlled entity",
+        "circumstances": "Mr David Nicholas Castleden <Bullet Reef S/F A/C> - Trustee and beneficiary; Mr David Nicholas Saunt Castleden <DN Castleden Family Trust> - Trustee and potential beneficiary.",
+        "securitiesBeforeChange": [
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 3739604
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 1 unlisted options exercisable at $0.10 on or before 30 June 2027",
+            "quantity": 2500000
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 2 unlisted options exercisable at $0.20 on or before 1 July 2027",
+            "quantity": 2500000
+          }
+        ],
+        "securitiesAcquired": [
+          {
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 1500000
+          },
+          {
+            "class": "Unlisted Incentive Options exercisable at $0.07 on or before 12 November 2028",
+            "quantity": 1250000
+          }
+        ],
+        "securitiesDisposed": null,
+        "consideration": 75000,
+        "securitiesAfterChange": [
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 3739604
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 1 unlisted options exercisable at $0.10 on or before 30 June 2027",
+            "quantity": 2500000
+          },
+          {
+            "holder": "Mr David Nicholas Castleden <Bullet Reef S/F A/C>",
+            "class": "Tranche 2 unlisted options exercisable at $0.20 on or before 1 July 2027",
+            "quantity": 2500000
+          },
+          {
+            "holder": "Cratonix Pty Ltd",
+            "class": "Fully Paid Ordinary Shares",
+            "quantity": 1500000
+          },
+          {
+            "holder": "Mr David Nicholas Saunt Castleden <DN Castleden Family Trust>",
+            "class": "unlisted options exercisable at $0.07 on or before 12 November 2028",
+            "quantity": 1250000
+          }
+        ],
+        "natureOfChange": "Participation in share placement and grant of securities under dividend reinvestment plan, participation in buy-back",
+        "contractInterests": {
+          "detailOfContract": null,
+          "natureOfInterest": null,
+          "nameOfRegisteredHolder": null,
+          "dateOfChange": null,
+          "numberAndClassOfSecuritiesPrior": null,
+          "interestAcquired": null,
+          "interestDisposed": null,
+          "valueConsideration": null,
+          "interestAfterChange": null
+        },
+        "closedPeriodTrade": {
+          "wereInterestsTradedDuringClosedPeriod": "No",
+          "priorWrittenClearanceProvided": "N/A",
+          "dateClearanceProvided": "N/A"
+        }
+      },
+      "substanceHolder": null
+    }
+  ]
+}
